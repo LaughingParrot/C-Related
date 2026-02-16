@@ -1,0 +1,4 @@
+Line 1: Hello file I/O
+X
+Line 3: number=42, float=3.14
+Line 4: appended text
